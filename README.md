@@ -10,6 +10,7 @@ The project uses a Graph Data Structure to represent the connections between pla
 The purpose of this project is to demonstrate how graphs and searching algorithms can be used to find routes between connected locations.
 
 
+
 MUNICIPALITY MODELED
 
 Barangay: Dalakit
@@ -18,20 +19,35 @@ Province: Northern Samar
 Country: Philippines
 
 The program includes important locations and streets within the modeled area, such as:
+
 • Dalakit Barangay Hall
+
 • Dalakit Barangay Council
+
 • Northern Samar Provincial Capitol
+
 • Dalakit Barangay Health Station
+
 • Generoso R. Frigillana Memorial School
+
 • National Irrigation Administration
+
 • DSWD Northern Samar
+
 • Catarman National High School
+
 • Justice Building
+
 • Catarman Airport Terminal
+
 • Capitol Road
+
 • Frigillana Street
+
 • Justice Road
+
 • Other connected streets
+
 
 GRAPH REPRESENTATION
 
