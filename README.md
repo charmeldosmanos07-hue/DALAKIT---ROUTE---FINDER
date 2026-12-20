@@ -118,19 +118,17 @@ Number of connections: 2
 The actual DFS route may differ depending on the order of connections in the graph.
 
 
-
-
 Features of the Application
 The Dalakit Route Finder includes the following features:
-Location Selection – Users can enter a location by typing its complete name or selecting its corresponding number.
-Input Validation – Checks whether the entered starting point and destination exist in the graph.
-Graph Validation – Checks whether all connections exist and are two-way.
-BFS Pathfinding – Finds a route with the fewest connections.
-DFS Pathfinding – Finds a possible route using depth-first exploration.
+1. Location Selection – Users can enter a 2. location by typing its complete name or selecting its corresponding number.
+3. Input Validation – Checks whether the entered starting point and destination exist in the graph.
+4. Graph Validation – Checks whether all connections exist and are two-way.
+5. BFS Pathfinding – Finds a route with the fewest connections.
+6. DFS Pathfinding – Finds a possible route using depth-first exploration.
 Route Display – Displays the locations included in the discovered route.
-Connection Counter – Displays the total number of connections in the route.
-No-Route Testing – Tests whether the program correctly identifies disconnected locations.
-Repeat Search – Allows users to search for another route without restarting the application.
+7. Connection Counter – Displays the total number of connections in the route.
+8. No-Route Testing – Tests whether the program correctly identifies disconnected locations.
+9. Repeat Search – Allows users to search for another route without restarting the application.
 
 Requirements
 Before running the program, make sure you have:
@@ -184,7 +182,8 @@ BFS ROUTE FOUND
 2. Capitol Road
 3. Dalakit Barangay Health Station
 
-Number of connections: 2
+Number of Connections: 2
+
 ==============================================================
 
 Example 2: Successful DFS Search
@@ -204,6 +203,7 @@ DFS ROUTE FOUND
 3. Dalakit Barangay Health Station
 
 Number of connections: 2
+
 ==============================================================
 
 Example 3: No-Route Test
@@ -217,13 +217,14 @@ Thank you for using Dalakit Route Finder!
 
 The test passes when the algorithm correctly determines that no route exists.
 
+
 Project Structure
 Dalakit-Route-Finder/
 │
 ├── main.py
 ├── README.md
 └── CONTRIBUTIONS.md
-
+. 
 File descriptions:
 main.py – Contains the complete Python source code, graph data, BFS, DFS, and main application.
 README.md – Contains the project description, instructions, algorithms, and sample outputs.
