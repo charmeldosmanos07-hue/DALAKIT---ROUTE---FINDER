@@ -1,7 +1,7 @@
 # DALAKIT---ROUTE---FINDER
 A Graph-Based Route Finding Application Using BFS and DFS
 
-Project Description
+PROJECT DESCRIPTION
 
 The Dalakit Route Finder is a Python console application that helps users find possible routes between different locations and streets in Barangay Dalakit, Catarman, Northern Samar.
 
@@ -10,7 +10,7 @@ The project uses a Graph Data Structure to represent the connections between pla
 The purpose of this project is to demonstrate how graphs and searching algorithms can be used to find routes between connected locations.
 
 
-Municipality Modeled
+MUNICIPALITY MODELED
 
 Barangay: Dalakit
 Municipality: Catarman
@@ -33,7 +33,7 @@ The program includes important locations and streets within the modeled area, su
 • Justice Road
 • Other connected streets
 
-Graph Representation
+GRAPH REPRESENTATION
 
 The project uses an Undirected and Unweighted Graph.
 The graph is stored using an Adjacency List, which is implemented through a Python dictionary.
@@ -46,7 +46,7 @@ In this project:
 • Edges: Represent the connections between locations and streets.
 
 
-Example of the Graph
+EXAMPLE OF THE GRAPH
 
 Dalakit Barangay Hall
           |
@@ -58,7 +58,8 @@ Dalakit Barangay Hall
 
 This is only a simplified illustration of selected connections in the actual graph.
 
-Adjacency List Example
+ADJACENCY LIST EXAMPLE
+
 GRAPH = {
     "Dalakit Barangay Hall": ["Capitol Road"],
     "Dalakit Barangay Council": ["Capitol Road"],
@@ -70,7 +71,8 @@ Each dictionary key represents a location, while its list contains the locations
 The program also automatically creates two-way connections. This means that if Location A is connected to Location B, Location B is also connected to Location A.
 
 
-Algorithms Used
+ALGORITHMS USED
+
 The project implements two graph traversal and pathfinding algorithms.
 
 A. Breadth-First Search (BFS)
@@ -115,10 +117,9 @@ DFS ROUTE FOUND
 
 Number of connections: 2
 
-The actual DFS route may differ depending on the order of connections in the graph.
+The actual DFS route may differ depending on the order of connections in the graph. 
 
-
-Features of the Application
+FEATURES OF THE APPLICATION
 
 The Dalakit Route Finder includes the following features:
 1. Location Selection – Users can enter a 2. location by typing its complete name or selecting its corresponding number.
@@ -131,7 +132,8 @@ Route Display – Displays the locations included in the discovered route.
 8. No-Route Testing – Tests whether the program correctly identifies disconnected locations.
 9. Repeat Search – Allows users to search for another route without restarting the application.
 
-Requirements
+
+REQUIREMENTS
 
 Before running the program, make sure you have:
 • Python 3 installed on your computer.
@@ -139,7 +141,7 @@ Before running the program, make sure you have:
 • No additional Python packages are required because the program uses built-in Python modules.
 
 
-How to Run the Program
+HOW TO RUN THE PROGRAM
 
 Follow these steps:
 Step 1: Download or Clone the Repository
@@ -230,18 +232,18 @@ Dalakit-Route-Finder/
 └── CONTRIBUTIONS.md
 
 
-File descriptions:
+FILE DESCRIPTIONS:
 
 main.py – Contains the complete Python source code, graph data, BFS, DFS, and main application.
 README.md – Contains the project description, instructions, algorithms, and sample outputs.
 CONTRIBUTIONS.md – Records the contributions of each team member.
 
-Team Contributions
+TEAM CONTRIBUTIONS
 
 The contributions of each team member are documented in the CONTRIBUTIONS.md file.
 Each member's actual tasks and responsibilities should be listed to recognize their participation in the project.
 
-Conclusion
+CONCLUSION
 
 The Dalakit Route Finder demonstrates how graph data structures and searching algorithms can be applied to a simple route-finding problem.
 
