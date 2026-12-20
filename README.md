@@ -119,6 +119,7 @@ The actual DFS route may differ depending on the order of connections in the gra
 
 
 Features of the Application
+
 The Dalakit Route Finder includes the following features:
 1. Location Selection – Users can enter a 2. location by typing its complete name or selecting its corresponding number.
 3. Input Validation – Checks whether the entered starting point and destination exist in the graph.
@@ -131,16 +132,15 @@ Route Display – Displays the locations included in the discovered route.
 9. Repeat Search – Allows users to search for another route without restarting the application.
 
 Requirements
+
 Before running the program, make sure you have:
 • Python 3 installed on your computer.
 • A code editor or terminal.
 • No additional Python packages are required because the program uses built-in Python modules.
 
 
-
-
-
 How to Run the Program
+
 Follow these steps:
 Step 1: Download or Clone the Repository
 Clone the GitHub repository using:
@@ -219,6 +219,7 @@ The test passes when the algorithm correctly determines that no route exists.
 
 
 Project Structure
+
 Dalakit-Route-Finder/
 │
 
@@ -230,20 +231,24 @@ Dalakit-Route-Finder/
 
 
 File descriptions:
+
 main.py – Contains the complete Python source code, graph data, BFS, DFS, and main application.
 README.md – Contains the project description, instructions, algorithms, and sample outputs.
 CONTRIBUTIONS.md – Records the contributions of each team member.
 
 Team Contributions
+
 The contributions of each team member are documented in the CONTRIBUTIONS.md file.
 Each member's actual tasks and responsibilities should be listed to recognize their participation in the project.
 
 Conclusion
+
 The Dalakit Route Finder demonstrates how graph data structures and searching algorithms can be applied to a simple route-finding problem.
 
 Through the implementation of BFS and DFS, the application can search for routes between connected locations. It also demonstrates graph validation, input validation, and no-route testing.
 
 This project helps students understand the practical application of graphs, queues, stacks, and graph traversal algorithms using Python.
+
 
 Project: Dalakit Route Finder
 Technology Used: Python 3
