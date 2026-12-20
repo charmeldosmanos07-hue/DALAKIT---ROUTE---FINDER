@@ -1,17 +1,17 @@
 # DALAKIT---ROUTE---FINDER
-DALAKIT ROUTE FINDER
 A Graph-Based Route Finding Application Using BFS and DFS
 
 Project Description
+
 The Dalakit Route Finder is a Python console application that helps users find possible routes between different locations and streets in Barangay Dalakit, Catarman, Northern Samar.
 
 The project uses a Graph Data Structure to represent the connections between places. It also uses two pathfinding algorithms: Breadth-First Search (BFS) and Depth-First Search (DFS).
 
 The purpose of this project is to demonstrate how graphs and searching algorithms can be used to find routes between connected locations.
 
-Note: This is an educational route-finding application. The roads and connections are modeled for programming purposes and are not verified real-world navigation data.
 
 Municipality Modeled
+
 Barangay: Dalakit
 Municipality: Catarman
 Province: Northern Samar
@@ -34,6 +34,7 @@ The program includes important locations and streets within the modeled area, su
 • Other connected streets
 
 Graph Representation
+
 The project uses an Undirected and Unweighted Graph.
 The graph is stored using an Adjacency List, which is implemented through a Python dictionary.
 
@@ -43,8 +44,6 @@ A graph is a data structure consisting of nodes (vertices) and edges (connection
 In this project:
 • Nodes (Vertices): Represent the different locations and streets.
 • Edges: Represent the connections between locations and streets.
-
-
 
 
 Example of the Graph
@@ -246,6 +245,3 @@ Technology Used: Python 3
 Data Structure: Undirected and Unweighted Graph (Adjacency List)
 Algorithms: Breadth-First Search (BFS) and Depth-First Search (DFS)
 Location Modeled: Barangay Dalakit, Catarman, Northern Samar, Philippines
-
-
-A Python-based route finder that uses Graph, Breadth-First Search (BFS), and Depth-First Search (DFS) to find possible routes between places and streets in Barangay Dalakit, Catarman, Northern Samar.
