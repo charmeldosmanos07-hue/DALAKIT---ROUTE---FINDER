@@ -55,10 +55,13 @@ The project uses an Undirected and Unweighted Graph.
 The graph is stored using an Adjacency List, which is implemented through a Python dictionary.
 
 What is a Graph?
+
 A graph is a data structure consisting of nodes (vertices) and edges (connections).
 
 In this project:
+
 • Nodes (Vertices): Represent the different locations and streets.
+
 • Edges: Represent the connections between locations and streets.
 
 
@@ -101,7 +104,9 @@ It uses a queue to keep track of locations that need to be visited.
 
 Purpose:
 • Finds a route with the fewest connections in an unweighted graph.
+
 • Avoids visiting the same location more than once.
+
 • Returns the discovered route from the starting point to the destination.
 
 Example:
@@ -120,8 +125,11 @@ Depth-First Search explores one path as far as possible before going back and tr
 It uses a stack to manage the locations it needs to explore.
 
 Purpose:
+
 • Finds a possible route between two connected locations.
+
 • Explores paths deeply before backtracking.
+
 • Avoids visiting the same location more than once.
 
 Unlike BFS, DFS does not guarantee the route with the fewest connections.
@@ -285,7 +293,11 @@ This project helps students understand the practical application of graphs, queu
 
 
 Project: Dalakit Route Finder
+
 Technology Used: Python 3
+
 Data Structure: Undirected and Unweighted Graph (Adjacency List)
+
 Algorithms: Breadth-First Search (BFS) and Depth-First Search (DFS)
+
 Location Modeled: Barangay Dalakit, Catarman, Northern Samar, Philippines
