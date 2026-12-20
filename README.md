@@ -77,9 +77,13 @@ This is only a simplified illustration of selected connections in the actual gra
 ADJACENCY LIST EXAMPLE
 
 GRAPH = {
+   
     "Dalakit Barangay Hall": ["Capitol Road"],
+    
     "Dalakit Barangay Council": ["Capitol Road"],
+   
     "Northern Samar Provincial Capitol": ["Capitol Road"],
+    
     "Dalakit Barangay Health Station": ["Capitol Road"]
 }
 
