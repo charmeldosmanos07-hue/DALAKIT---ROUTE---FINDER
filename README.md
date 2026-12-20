@@ -156,37 +156,49 @@ Route Display – Displays the locations included in the discovered route.
 REQUIREMENTS
 
 Before running the program, make sure you have:
+
 • Python 3 installed on your computer.
+
 • A code editor or terminal.
-• No additional Python packages are required because the program uses built-in Python modules.
+
+• No additional Python packages are 
+required because the program uses built-in Python modules.
 
 
 HOW TO RUN THE PROGRAM
 
 Follow these steps:
+
 Step 1: Download or Clone the Repository
 Clone the GitHub repository using:
+
 git clone YOUR_GITHUB_REPOSITORY_URL
 
 Step 2: Open the Project Folder
+
 cd Dalakit-Route-Finder
 
 Step 3: Run the Python Application
+
 python main.py
 
 If your computer uses python3, run:
 python3 main.py
 
 Step 4: Select Your Starting Point and Destination
+
 Enter the complete location name or its corresponding number.
 
 Step 5: Choose the Pathfinding Algorithm
+
 Enter 1 to use BFS.
 Enter 2 to use DFS.
 
 Step 6: View the Route
+
 The program will display the discovered route and the number of connections.
 You can also choose to search for another route.
+
 Sample Program Outputs
 Example 1: Successful BFS Search
 Starting point: Dalakit Barangay Hall
